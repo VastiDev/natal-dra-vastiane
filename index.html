@@ -28,7 +28,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* capa: a tela inteira é o botão; a foto some no preto e o presente fica embaixo */
 #abrir{position:fixed;inset:0;width:100%;padding:0;text-align:center;transition:opacity .6s}
 #abrir:focus-visible{outline-offset:-8px}
-#foto{position:absolute;top:0;left:50%;height:60vh;width:min(100vw,50vh);translate:-50% 0;overflow:hidden;-webkit-mask:linear-gradient(#000 58%,#0000 97%);mask:linear-gradient(#000 58%,#0000 97%)}
+#foto{position:absolute;top:0;left:50%;max-height:60vh;width:min(100vw,50vh);translate:-50% 0;overflow:hidden;-webkit-mask:linear-gradient(#000 58%,#0000 97%);mask:linear-gradient(#000 58%,#0000 97%)}
 #foto::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 49% 48% at 50% 40%,#b57a2a90,#b57a2a30 55%,#0000)}
 #foto img{position:relative;display:block;width:100%;height:auto}
 #foto::after{content:'';position:absolute;inset:0;background:linear-gradient(#0000 45%,#070605e6 84%,#070605);-webkit-mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000);mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000)}
@@ -39,7 +39,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @keyframes pulsa{50%{transform:scale(1.05)}}
 
 @media(min-aspect-ratio:1/1){
- #foto{left:4vw;translate:none;height:100vh;width:min(46vw,76vh);-webkit-mask:linear-gradient(#000 62%,#0000 99%);mask:linear-gradient(#000 62%,#0000 99%)}
+ #foto{left:4vw;translate:none;max-height:100vh;width:min(46vw,76vh);-webkit-mask:linear-gradient(#000 62%,#0000 99%);mask:linear-gradient(#000 62%,#0000 99%)}
  #foto::after{background:linear-gradient(#0000 50%,#070605e0 90%,#070605)}
  #capa{left:50vw;top:7vh}
  #abrir .assin{width:min(36vw,48vh,430px)}
